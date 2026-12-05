@@ -1,0 +1,9 @@
+Practical 15
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Details:
+See Practical_15.html for the program.

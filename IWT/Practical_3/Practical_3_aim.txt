@@ -1,0 +1,9 @@
+Practical 3
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Details:
+See Practical_3.html for the program.

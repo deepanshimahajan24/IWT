@@ -1,0 +1,33 @@
+Practical 1
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Details:
+Client-server architecture: a client (web browser) requests a resource and a server (Apache, Nginx etc.) provides it over HTTP/HTTPS.
+
+Working:
+- User types a URL; DNS converts the domain name to an IP address.
+- Browser connects to the server (TCP, plus TLS for HTTPS) and sends an HTTP request.
+- Server returns an HTTP response; browser renders HTML and requests linked CSS, JS and images.
+
+HTTP request: request line (method, path, version), headers, optional body. Methods: GET, POST, PUT, PATCH, DELETE.
+HTTP response: status line (version, code, reason), headers, optional body.
+Status codes: 1xx Informational, 2xx Success, 3xx Redirection, 4xx Client error, 5xx Server error.
+
+Observing with Developer Tools: press F12 > Network tab > reload (Ctrl+R) > click a request to see Headers, Response/Preview and Timing.
+
+Sample request and response (page served from a local server):
+GET /index.html HTTP/1.1
+Host: localhost:8765
+User-Agent: curl/8.5.0
+Accept: */*
+
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.13.18
+Content-Type: text/html
+Content-Length: 559
+
+Conclusion: The client-server model was studied, and the structure of HTTP requests and responses and the method of inspecting them in Developer Tools were understood.

@@ -1,0 +1,16 @@
+Practical 21
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Details:
+Testing and optimisation steps:
+- Open the page in Chrome, Firefox and Edge and compare the layout.
+- Use Device Toolbar (Ctrl + Shift + M) to test screen sizes.
+- Use WebP images with a JPG fallback (banner: 12,090 bytes to 7,594 bytes).
+- Use loading="lazy" for images and preload="none" for video.
+- Remove unnecessary spaces in CSS and check speed with Lighthouse.
+
+Media files included in this folder (placeholder versions, replace with your own if you have them): banner.webp, banner.jpg, campus.jpg, poster.jpg, promo.mp4, promo.webm

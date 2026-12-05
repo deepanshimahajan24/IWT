@@ -1,0 +1,9 @@
+Practical 5
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Details:
+Media files included in this folder (placeholder versions, replace with your own if you have them): banner.jpg, theme.mp3, promo.mp4, promo.webm, poster.jpg

@@ -1,0 +1,13 @@
+Practical 24
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Details:
+A responsive club website using HTML5, CSS3 and Bootstrap (Bootswatch Cerulean 5.3.2 via jsDelivr CDN).
+
+Testing and deployment:
+- Test all widths with Device Toolbar and validate the HTML.
+- Upload to a GitHub repository and enable GitHub Pages.

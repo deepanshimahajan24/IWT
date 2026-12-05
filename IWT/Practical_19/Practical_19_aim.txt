@@ -1,0 +1,9 @@
+Practical 19
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Details:
+Uses Bootswatch (Cerulean) and Bootstrap 5.3.2 bundle JS from the jsDelivr CDN, so an internet connection is needed.

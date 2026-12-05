@@ -1,0 +1,25 @@
+Practical 20
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Details:
+Errors identified and corrections made:
+- Missing lang attribute and charset: both added.
+- text-align: centre changed to center.
+- padding 10px had no colon: changed to padding: 10px.
+- font-size: 18 had no unit: changed to 18px.
+- <h1> was closed with </h2>: closing tag corrected.
+- Broken link #abuot changed to #about.
+- Misspelt attribute herf changed to href.
+- Image had no alt text: added.
+- Paragraph closed explicitly with </p>.
+
+Steps:
+- Inspect the page using the Elements and Console tabs (F12).
+- Validate HTML at validator.w3.org and CSS at jigsaw.w3.org/css-validator.
+
+Files: Practical_20_error.html (before correction), Practical_20.html (after correction).
+Media file included in this folder (placeholder version, replace with your own if you have it): campus.jpg

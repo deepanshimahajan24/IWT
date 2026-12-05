@@ -1,0 +1,13 @@
+Practical 23
+Subject: Introduction to Web Technologies (26CSE0106)
+Name: Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Details:
+Maintenance checklist:
+- Update the content and commit the changes to the repository.
+- Click every link and correct broken ones.
+- Validate HTML and CSS using the W3C validators.
+- Check accessibility with Lighthouse and test mobile and desktop widths.

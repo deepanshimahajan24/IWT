@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Client-Server Architecture and HTTP</title>
+ <style>
+ body { font-family: Arial, sans-serif; margin: 20px 40px; line-height: 1.5; }
+ h1 { color: #1f3a5f; }
+ .diagram { display: flex; align-items: center; justify-content: center;
+ gap: 20px; margin: 20px 0; flex-wrap: wrap; }
+ .box { border: 2px solid #1f3a5f; background: #e8eef8; padding: 20px 30px;
+ text-align: center; font-weight: bold; }
+ .arrows { text-align: center; font-size: 14px; }
+ pre { background: #f4f4f4; padding: 12px; border-left: 4px solid #1f3a5f;
+ overflow-x: auto; }
+ </style>
+</head>
+<body>
+ <h1>Experiment 1: Client-Server Architecture and HTTP</h1>
+ <p><strong>Aim:</strong> Explain Client-Server Architecture and observe HTTP
+ Requests and Responses using Browser Developer Tools.</p>
+
+ <h2>Theory</h2>
+ <p>Client-server architecture is a model in which a client requests a service
+ or resource and a server provides it. In web technology the client is usually
+ a web browser, and the server is a computer running web server software such
+ as Apache or Nginx. They communicate over a network using HTTP or HTTPS.</p>
+
+ <div class="diagram">
+ <div class="box">CLIENT<br><small>(Web Browser)</small></div>
+ <div class="arrows">
+ 1. HTTP Request (GET /index.html) &rarr;<br>
+ &larr; 2. HTTP Response (200 OK + HTML)
+ </div>
+ <div class="box">SERVER<br><small>(Web Server)</small></div>
+ </div>
+
+ <h2>Working</h2>
+ <ol>
+ <li>The user types a URL in the browser.</li>
+ <li>DNS converts the domain name into an IP address.</li>
+ <li>The browser connects to the server (TCP, plus TLS for HTTPS).</li>
+ <li>The browser sends an HTTP request.</li>
+ <li>The server processes it and returns an HTTP response.</li>
+ <li>The browser renders the HTML and requests linked CSS, JavaScript and images.</li>
+ </ol>
+
+ <h2>HTTP Request</h2>
+ <p>It contains a request line (method, path, version), headers and an optional
+ body. Common methods are GET (retrieve data), POST (submit data), PUT (replace
+ data), PATCH (partly update data) and DELETE (remove data).</p>
+
+ <h2>HTTP Response</h2>
+ <p>It contains a status line (version, status code, reason), headers and an
+ optional body.</p>
+ <ul>
+ <li>1xx: Informational</li>
+ <li>2xx: Success (200 OK, 201 Created)</li>
+ <li>3xx: Redirection (301 Moved Permanently, 304 Not Modified)</li>
+ <li>4xx: Client error (400 Bad Request, 404 Not Found)</li>
+ <li>5xx: Server error (500 Internal Server Error)</li>
+ </ul>
+
+ <h2>Observing Requests using Browser Developer Tools</h2>
+ <ul>
+ <li>Open a browser such as Chrome and press F12 (or Ctrl + Shift + I).</li>
+ <li>Select the Network tab and reload the page (Ctrl + R).</li>
+ <li>Click any request in the list.</li>
+ <li>Under Headers, view the Request URL, Request Method, Status Code, Request
+ Headers and Response Headers.</li>
+ <li>Use the Response or Preview tab to see the returned content, and the Timing
+ tab to see the time taken.</li>
+ </ul>
+
+ <h2>Sample Request and Response (page served from a local server)</h2>
+ <pre>GET /index.html HTTP/1.1
+Host: localhost:8765
+User-Agent: curl/8.5.0
+Accept: */*</pre>
+ <pre>HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.13.18
+Content-Type: text/html
+Content-Length: 559</pre>
+
+ <h2>Conclusion</h2>
+ <p>The client-server model was studied, and the structure of HTTP requests and
+ responses and the method of inspecting them in Developer Tools were
+ understood.</p>
+</body>
+</html>
